@@ -43,6 +43,10 @@ jobs:
         working-directory: mobile
         run: npx cap add ios
 
+      - name: Generate Qasedak app icons and splash screen
+        working-directory: mobile
+        run: npm run assets
+
       - name: Sync native project
         working-directory: mobile
         run: npx cap sync ios
