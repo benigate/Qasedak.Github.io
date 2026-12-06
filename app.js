@@ -1596,7 +1596,7 @@
   updateAccountUI();
   processVerificationLink();
   refreshSession();
-  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  if (!window.QASEDAK_NATIVE_APP && 'serviceWorker' in navigator && location.protocol !== 'file:') {
     window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
   }
 })();
