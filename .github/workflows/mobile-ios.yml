@@ -1,0 +1,74 @@
+name: Build Qasedak iOS App
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [mobile-app-capacitor]
+    paths:
+      - 'mobile/**'
+      - 'index.html'
+      - 'app.js'
+      - 'style.css'
+      - 'icon.svg'
+      - 'manifest.webmanifest'
+      - 'sw.js'
+      - '.github/workflows/mobile-ios.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  ios-simulator:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: mobile/package.json
+
+      - name: Install dependencies
+        working-directory: mobile
+        run: npm install --no-audit --no-fund
+
+      - name: Prepare Qasedak web app
+        working-directory: mobile
+        run: npm run sync:web
+
+      - name: Generate iOS project
+        working-directory: mobile
+        run: npx cap add ios
+
+      - name: Sync native project
+        working-directory: mobile
+        run: npx cap sync ios
+
+      - name: Build iOS Simulator app
+        working-directory: mobile
+        run: |
+          xcodebuild \
+            -workspace ios/App/App.xcworkspace \
+            -scheme App \
+            -configuration Debug \
+            -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build/ios \
+            CODE_SIGNING_ALLOWED=NO build
+
+      - name: Package simulator app
+        working-directory: mobile
+        run: |
+          cd build/ios/Build/Products/Debug-iphonesimulator
+          zip -r "$GITHUB_WORKSPACE/Qasedak-iOS-Simulator.zip" App.app
+
+      - name: Upload iOS Simulator build
+        uses: actions/upload-artifact@v4
+        with:
+          name: qasedak-ios-simulator
+          path: Qasedak-iOS-Simulator.zip
+          if-no-files-found: error
+          retention-days: 14
