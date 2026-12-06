@@ -26,8 +26,8 @@ for (const file of files) {
 const indexPath = path.join(webDir, 'index.html');
 let html = await readFile(indexPath, 'utf8');
 html = html.replace(
-  '<script src="app.js?v=20261206-58"></script>',
-  '<script>window.QASEDAK_NATIVE_APP = true;</script>\n  <script src="app.js?v=20261206-58"></script>'
+  /<script src="app\\.js[^"]*"><\\/script>/,
+  (tag) => '<script>window.QASEDAK_NATIVE_APP = true;</script>\\n  ' + tag
 );
 await writeFile(indexPath, html, 'utf8');
 
