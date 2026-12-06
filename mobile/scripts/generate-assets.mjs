@@ -1,4 +1,4 @@
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import sharp from 'sharp';
@@ -8,17 +8,27 @@ const repoDir = path.resolve(mobileDir, '..');
 const assetsDir = path.join(mobileDir, 'assets');
 await mkdir(assetsDir, { recursive: true });
 
-const iconSvg = await readFile(path.join(repoDir, 'icon.svg'), 'utf8');
-await sharp(Buffer.from(iconSvg))
+const iconSvg = await readFile(path.join(repoDir, 'icon.svg'));
+const iconPath = path.join(assetsDir, 'icon.png');
+const iconPng = await sharp(iconSvg)
   .resize(1024, 1024, { fit: 'contain' })
   .png()
-  .toFile(path.join(assetsDir, 'icon.png'));
+  .toBuffer();
+await sharp(iconPng).toFile(iconPath);
 
-const splashSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="2732" height="2732" viewBox="0 0 2732 2732">
-  <rect width="2732" height="2732" fill="#101a16"/>
-  <image href="data:image/svg+xml;base64,${Buffer.from(iconSvg).toString('base64')}" x="946" y="946" width="840" height="840"/>
-</svg>`;
-const splash = await sharp(Buffer.from(splashSvg)).png().toBuffer();
-await writeFile(path.join(assetsDir, 'splash.png'), splash);
-await writeFile(path.join(assetsDir, 'splash-dark.png'), splash);
+const splashPath = path.join(assetsDir, 'splash.png');
+const splash = await sharp({
+  create: {
+    width: 2732,
+    height: 2732,
+    channels: 4,
+    background: '#101a16'
+  }
+})
+  .composite([{ input: iconPng, left: 854, top: 854, width: 1024, height: 1024 }])
+  .png()
+  .toBuffer();
+
+await sharp(splash).toFile(splashPath);
+await sharp(splash).toFile(path.join(assetsDir, 'splash-dark.png'));
 console.log('Generated Qasedak icon and splash source images.');
