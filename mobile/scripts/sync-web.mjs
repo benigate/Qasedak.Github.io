@@ -20,14 +20,12 @@ for (const file of files) {
   await cp(path.join(repoDir, file), path.join(webDir, file));
 }
 
-// A native WebView does not need the website's service worker. The app bundle
-// already contains its shell; keeping the registration harmlessly disabled
-// avoids two competing cache layers inside the native application.
+// The native app bundles its own web shell, so it does not need a service worker.
 const indexPath = path.join(webDir, 'index.html');
 let html = await readFile(indexPath, 'utf8');
 html = html.replace(
-  /<script src="app\\.js[^"]*"><\\/script>/,
-  (tag) => '<script>window.QASEDAK_NATIVE_APP = true;</script>\\n  ' + tag
+  /<script src="app\.js[^"]*"><\/script>/,
+  (tag) => '<script>window.QASEDAK_NATIVE_APP = true;</script>\n  ' + tag
 );
 await writeFile(indexPath, html, 'utf8');
 
