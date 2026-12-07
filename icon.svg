@@ -1,20 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#17251f"/>
-  <circle cx="256" cy="256" r="174" fill="#20362b" stroke="#d8c58b" stroke-width="8"/>
-  <g stroke="#e8d9a8" stroke-width="8" stroke-linecap="round" fill="none">
-    <path d="M256 253 L256 399"/>
-    <path d="M256 340 Q210 315 184 337 Q213 367 256 354"/>
-    <path d="M256 360 Q302 329 332 350 Q302 382 256 374"/>
-    <path d="M256 253 L256 112"/>
-    <path d="M256 253 L183 132 M256 253 L329 132 M256 253 L134 205 M256 253 L378 205 M256 253 L145 294 M256 253 L367 294 M256 253 L198 105 M256 253 L314 105"/>
-    <path d="M256 253 L256 91 M256 253 L166 158 M256 253 L346 158 M256 253 L119 252 M256 253 L393 252 M256 253 L173 332 M256 253 L339 332"/>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#211735"/>
+      <stop offset="1" stop-color="#101a30"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a88ae8"/>
+      <stop offset="1" stop-color="#69b7d2"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f0ddb0"/>
+      <stop offset="1" stop-color="#c9a96e"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="246" r="205" fill="none" stroke="url(#glow)" stroke-opacity=".42" stroke-width="3"/>
+  <ellipse cx="256" cy="260" rx="184" ry="145" fill="#8068b5" opacity=".12"/>
+  <path d="M75 366 Q256 342 437 366" fill="none" stroke="#bca6dc" stroke-opacity=".25" stroke-width="3"/>
+  <!-- girl -->
+  <g fill="#17182b" stroke="url(#glow)" stroke-width="3" stroke-linejoin="round">
+    <path d="M117 153 Q99 126 116 102 Q135 77 165 91 Q191 103 181 139 Q175 160 157 166Z"/>
+    <path d="M116 112 Q105 73 145 66 Q182 65 190 105 Q169 85 146 91 Q130 94 116 112Z" stroke="none"/>
+    <path d="M111 178 Q86 196 91 250 L72 359 L128 359 L151 275 L171 359 L225 359 L195 246 Q202 198 174 178Z"/>
+    <path d="M111 198 Q81 201 64 236 L45 261" fill="none" stroke-width="15" stroke-linecap="round"/>
+    <path d="M177 199 Q202 202 225 176 L244 151" fill="none" stroke-width="15" stroke-linecap="round"/>
   </g>
-  <g fill="#e8d9a8">
-    <circle cx="256" cy="91" r="10"/><circle cx="198" cy="105" r="9"/><circle cx="314" cy="105" r="9"/>
-    <circle cx="183" cy="132" r="9"/><circle cx="329" cy="132" r="9"/><circle cx="134" cy="205" r="9"/>
-    <circle cx="378" cy="205" r="9"/><circle cx="119" cy="252" r="9"/><circle cx="393" cy="252" r="9"/>
-    <circle cx="145" cy="294" r="9"/><circle cx="367" cy="294" r="9"/><circle cx="166" cy="158" r="8"/>
-    <circle cx="346" cy="158" r="8"/><circle cx="173" cy="332" r="8"/><circle cx="339" cy="332" r="8"/>
+  <!-- boy -->
+  <g fill="#17182b" stroke="url(#glow)" stroke-width="3" stroke-linejoin="round">
+    <circle cx="365" cy="127" r="35"/>
+    <path d="M330 121 Q334 82 371 89 Q402 94 400 132 Q379 108 354 111 Q341 113 330 121Z" stroke="none"/>
+    <path d="M333 171 Q307 190 312 246 L288 359 L343 359 L366 276 L386 359 L440 359 L412 245 Q419 195 392 171Z"/>
+    <path d="M334 198 Q309 202 288 177 L270 153" fill="none" stroke-width="15" stroke-linecap="round"/>
+    <path d="M397 198 Q425 204 443 237 L462 261" fill="none" stroke-width="15" stroke-linecap="round"/>
   </g>
-  <circle cx="256" cy="253" r="18" fill="#d8c58b"/>
+  <!-- dandelion seeds released into the space between them -->
+  <g fill="url(#gold)" stroke="#f4e8cc" stroke-width="1.5" stroke-linecap="round">
+    <circle cx="251" cy="123" r="5"/>
+    <path d="M251 123l-10 -12m10 12l-13 2m13 -2l-2 14m2 -14l11 -10m-11 10l13 7"/>
+    <circle cx="278" cy="91" r="4"/>
+    <path d="M278 91l-8 -10m8 10l10 -10m-10 10l11 8m-11 -8l-9 9"/>
+    <circle cx="239" cy="177" r="3.5"/>
+    <path d="M239 177l-8 -9m8 9l-10 2m10 -2l0 10m0 -10l9 -7"/>
+    <circle cx="293" cy="157" r="3.5"/>
+    <path d="M293 157l-8 -8m8 8l9 -9m-9 9l10 7"/>
+    <circle cx="256" cy="218" r="3"/>
+    <path d="M256 218l-7 -8m7 8l8 -7m-8 7l8 7"/>
+  </g>
+  <g fill="#d9c8f2" opacity=".7">
+    <circle cx="220" cy="91" r="3"/><circle cx="306" cy="112" r="2.5"/><circle cx="263" cy="69" r="2"/><circle cx="224" cy="145" r="2"/>
+  </g>
 </svg>
