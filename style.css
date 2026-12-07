@@ -932,3 +932,26 @@ input,textarea,select{font-size:16px}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+
+/* Qasedak story-led home identity */
+:root{--bg:#0b0d1b;--panel:#17172b;--text:#f2eff8;--muted:#b3aec5;--gold:#ddc99f;--line:#34314c}
+body{background:radial-gradient(ellipse at 50% 4%,#292344 0,#121326 42%,#0b0d1b 78%);color:var(--text)}
+.topbar{border-color:#ffffff14}
+.brand{color:#e0cda6}
+.language{border-color:#393550;color:#c3bdd2}
+.hero-story{padding:24px 2px 18px}
+.hero-story h1{font-size:clamp(27px,7vw,36px);line-height:1.55;color:#f5f0fa}
+.hero-story .eyebrow{color:#ddc99f}
+.hero-story .intro{max-width:470px;margin:12px auto;color:#c2bbd1}
+.silhouette-scene{width:100%;max-width:540px;margin:14px auto 8px;overflow:hidden;border-radius:26px;background:radial-gradient(ellipse at 50% 45%,#353052 0, #1a1b32 54%,#111326 100%);border:1px solid #bba8df30;box-shadow:0 18px 55px #05061180,inset 0 0 40px #9a7bd51a}
+.silhouette-scene svg{display:block;width:100%;height:auto}
+.home-manifesto{display:grid;gap:10px;max-width:500px;margin:18px auto 20px}
+.home-manifesto p{margin:0;padding:13px 15px;border:1px solid #bda9d82b;border-radius:15px;background:linear-gradient(120deg,#29243e99,#17182cbb);color:#e8dfd0;font-size:13px;line-height:2.05;text-align:center}
+.home-manifesto p:first-child{border-color:#d8c69a45;color:#eadfc9}
+.quote{display:none}
+.stats{margin-top:18px}
+.primary{background:linear-gradient(110deg,#e1d0aa,#cbb58a);color:#211d2b;box-shadow:0 8px 25px #cbb58a24}
+.secondary{border-color:#65577f;color:#e0cda6}
+@media(max-width:380px){.hero-story{padding-top:16px}.silhouette-scene{border-radius:19px}.home-manifesto p{font-size:12px;padding:11px 12px}}
+@media(prefers-reduced-motion:reduce){.dandelion{animation:none}}
