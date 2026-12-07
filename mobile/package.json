@@ -5,7 +5,7 @@
   "description": "Qasedak cross-platform mobile app built with Capacitor",
   "scripts": {
     "sync:web": "node scripts/sync-web.mjs",
-    "assets": "node scripts/generate-assets.mjs && capacitor-assets generate --iconBackgroundColor '#17251f' --splashBackgroundColor '#101a16'",
+    "assets": "node scripts/generate-assets.mjs && capacitor-assets generate --iconBackgroundColor '#211735' --splashBackgroundColor '#0b0d1b'",
     "cap:sync": "npm run sync:web && cap sync",
     "android:open": "cap open android",
     "ios:open": "cap open ios"
