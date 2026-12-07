@@ -22,7 +22,7 @@ const splash = await sharp({
     width: 2732,
     height: 2732,
     channels: 4,
-    background: '#101126'
+    background: '#0b0d1b'
   }
 })
   .composite([{ input: iconPng, left: 854, top: 854, width: 1024, height: 1024 }])
