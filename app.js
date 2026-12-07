@@ -1552,6 +1552,18 @@
     applyLanguage();
     updateAccountUI();
   });
+  document.querySelectorAll('[data-toggle-password]').forEach(toggle => {
+    toggle.addEventListener('click', () => {
+      const input = document.getElementById(toggle.dataset.togglePassword);
+      if (!input) return;
+      const show = input.type === 'password';
+      input.type = show ? 'text' : 'password';
+      toggle.setAttribute('aria-pressed', String(show));
+      toggle.textContent = show
+        ? (language === 'fa' ? toggle.dataset.faHide : toggle.dataset.enHide)
+        : (language === 'fa' ? toggle.dataset.faShow : toggle.dataset.enShow);
+    });
+  });
   $('#signupButton').addEventListener('click', signup);
   $('#loginButton').addEventListener('click', login);
   $('#emailLoginButton').addEventListener('click', loginWithEmail);
