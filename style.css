@@ -895,3 +895,22 @@ input:focus,.form-select:focus,textarea:focus{
   }
 }
 @media(prefers-reduced-motion:reduce){body::before,body::after,.dandelion{animation:none!important}}
+
+
+/* Qasedak native-app visual direction: elegant plum, midnight blue and restrained champagne gold */
+:root{color-scheme:dark;--bg:#101126;--panel:#1b1d38;--text:#f4f1fb;--muted:#b4b3ca;--gold:#dfc58e;--line:#393957;--accent:#9a83f2;--blue:#5e91ef}
+body{background:radial-gradient(ellipse at 18% 0%,#34265b 0,transparent 42%),radial-gradient(ellipse at 88% 12%,#17345e 0,transparent 36%),linear-gradient(145deg,#101126,#15172d 58%,#101a32);color:var(--text)}
+.topbar{border-bottom-color:#7770a033}.brand{color:var(--gold)}
+.language,input,.form-select,.account-status,.bio-panel,textarea,.message-card{background-color:#1b1d38;color:var(--text);border-color:var(--line)}
+.place,.encounter-card,.conversation-item{background:linear-gradient(145deg,#242344,#171b35);border-color:#454267}
+.bottom-nav{background:#111329ed;border-top-color:#393957}
+.primary{background:linear-gradient(110deg,#dfc58e,#f0dcae);color:#17172c;box-shadow:0 7px 24px #bda46a25}
+.secondary{color:#dfc58e;border-color:#555078}
+input:focus,textarea:focus,.form-select:focus{border-color:#9a83f2;box-shadow:0 0 0 3px #8065d822}
+.dandelion{color:#dfc58e;text-shadow:0 0 42px #9a83f277}
+.bottom-nav button.selected,.text-button,.wheel-result{color:#b9a8ff}
+.chat-avatar{background:radial-gradient(circle at 35% 25%,#b9a8ff,#5e91ef 76%);color:#111329}
+.message-outgoing{background:#29284b;border-color:#655b91}
+.wheel-wrap{filter:drop-shadow(0 0 22px #8065d833)}
+.fortune-wheel{border-color:#dfc58e;background:conic-gradient(#51417e 0 45deg,#31558a 45deg 90deg,#30264e 90deg 135deg,#8065a9 135deg 180deg,#51417e 180deg 225deg,#31558a 225deg 270deg,#30264e 270deg 315deg,#8065a9 315deg 360deg);box-shadow:0 0 0 5px #17172d,0 0 35px #8065a855}
+.encounter-card{box-shadow:0 12px 32px #08091c66}
