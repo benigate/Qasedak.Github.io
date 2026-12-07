@@ -897,20 +897,38 @@ input:focus,.form-select:focus,textarea:focus{
 @media(prefers-reduced-motion:reduce){body::before,body::after,.dandelion{animation:none!important}}
 
 
-/* Qasedak native-app visual direction: elegant plum, midnight blue and restrained champagne gold */
-:root{color-scheme:dark;--bg:#101126;--panel:#1b1d38;--text:#f4f1fb;--muted:#b4b3ca;--gold:#dfc58e;--line:#393957;--accent:#9a83f2;--blue:#5e91ef}
-body{background:radial-gradient(ellipse at 18% 0%,#34265b 0,transparent 42%),radial-gradient(ellipse at 88% 12%,#17345e 0,transparent 36%),linear-gradient(145deg,#101126,#15172d 58%,#101a32);color:var(--text)}
-.topbar{border-bottom-color:#7770a033}.brand{color:var(--gold)}
-.language,input,.form-select,.account-status,.bio-panel,textarea,.message-card{background-color:#1b1d38;color:var(--text);border-color:var(--line)}
-.place,.encounter-card,.conversation-item{background:linear-gradient(145deg,#242344,#171b35);border-color:#454267}
-.bottom-nav{background:#111329ed;border-top-color:#393957}
-.primary{background:linear-gradient(110deg,#dfc58e,#f0dcae);color:#17172c;box-shadow:0 7px 24px #bda46a25}
-.secondary{color:#dfc58e;border-color:#555078}
-input:focus,textarea:focus,.form-select:focus{border-color:#9a83f2;box-shadow:0 0 0 3px #8065d822}
-.dandelion{color:#dfc58e;text-shadow:0 0 42px #9a83f277}
-.bottom-nav button.selected,.text-button,.wheel-result{color:#b9a8ff}
-.chat-avatar{background:radial-gradient(circle at 35% 25%,#b9a8ff,#5e91ef 76%);color:#111329}
-.message-outgoing{background:#29284b;border-color:#655b91}
-.wheel-wrap{filter:drop-shadow(0 0 22px #8065d833)}
-.fortune-wheel{border-color:#dfc58e;background:conic-gradient(#51417e 0 45deg,#31558a 45deg 90deg,#30264e 90deg 135deg,#8065a9 135deg 180deg,#51417e 180deg 225deg,#31558a 225deg 270deg,#30264e 270deg 315deg,#8065a9 315deg 360deg);box-shadow:0 0 0 5px #17172d,0 0 35px #8065a855}
-.encounter-card{box-shadow:0 12px 32px #08091c66}
+
+
+/* Native mobile layout refinements */
+html{min-height:100%;-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-bottom:calc(88px + env(safe-area-inset-bottom))}
+body{min-height:100vh;min-height:100dvh;padding-bottom:calc(88px + env(safe-area-inset-bottom));overscroll-behavior-y:contain}
+.topbar{padding-top:env(safe-area-inset-top);height:calc(64px + env(safe-area-inset-top))}
+main{padding-bottom:calc(28px + env(safe-area-inset-bottom))}
+.bottom-nav{padding-bottom:max(9px,env(safe-area-inset-bottom));padding-left:max(5px,env(safe-area-inset-left));padding-right:max(5px,env(safe-area-inset-right));overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.bottom-nav::-webkit-scrollbar{display:none}
+.bottom-nav button{flex:0 0 auto;min-width:clamp(48px,14vw,62px);padding:3px 2px;touch-action:manipulation}
+.bottom-nav small{font-size:clamp(8px,2.4vw,10px)}
+button,a,input,textarea,select{touch-action:manipulation}
+input,textarea,select{font-size:16px}
+.chat-room{min-height:calc(100dvh - 190px);min-height:calc(100svh - 190px)}
+.chat-thread{overscroll-behavior:contain}
+.chat-compose{position:sticky;bottom:calc(72px + env(safe-area-inset-bottom));padding-bottom:max(6px,env(safe-area-inset-bottom))}
+@media(max-width:380px){
+  main{padding:16px 13px calc(28px + env(safe-area-inset-bottom))}
+  .topbar{padding-left:12px;padding-right:12px}
+  .brand{font-size:19px}
+  .top-actions{gap:5px}
+  .language{padding:6px 8px;font-size:11px}
+  .hero{padding-left:10px;padding-right:10px}
+  .hero h1{font-size:27px}
+  .bottom-nav button{min-width:54px}
+}
+@media(max-height:520px){
+  .hero{padding-top:16px;padding-bottom:10px}
+  .dandelion{font-size:72px;margin:12px auto}
+  .chat-room{min-height:calc(100dvh - 130px)}
+  #ambientMusicControls.ambient-music-controls{max-height:calc(100dvh - env(safe-area-inset-top) - 82px)}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
