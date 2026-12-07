@@ -66,14 +66,14 @@
           <label for="loginUsernameInput" data-fa="نام کاربری" data-en="Username">نام کاربری</label>
           <input id="loginUsernameInput" maxlength="30" autocomplete="username" placeholder="مثلاً dandelion_7">
           <label for="loginPasswordInput" data-fa="گذرواژه" data-en="Password">گذرواژه</label>
-          <input id="loginPasswordInput" type="password" autocomplete="current-password" placeholder="••••••••">
+          <div class="password-field"><input id="loginPasswordInput" type="password" autocomplete="current-password" placeholder="••••••••"><button class="password-visibility-toggle" type="button" data-toggle-password="loginPasswordInput" data-fa-show="نمایش" data-en-show="Show" data-fa-hide="پنهان‌کردن" data-en-hide="Hide" aria-pressed="false">نمایش</button></div>
           <button id="loginButton" class="primary" type="button" data-fa="ورود" data-en="Sign in">ورود</button>
           <button id="showEmailLoginButton" class="text-button" type="button" data-fa="ورود با ایمیل" data-en="Sign in with email">ورود با ایمیل</button>
           <section id="emailLoginPanel" class="bio-panel hidden">
             <label for="emailLoginInput" data-fa="ایمیل ثبت‌شده" data-en="Registered email">ایمیل ثبت‌شده</label>
             <input id="emailLoginInput" type="email" autocomplete="email" placeholder="you@example.com">
             <label for="emailLoginPasswordInput" data-fa="گذرواژه" data-en="Password">گذرواژه</label>
-            <input id="emailLoginPasswordInput" type="password" autocomplete="current-password" placeholder="••••••••">
+            <div class="password-field"><input id="emailLoginPasswordInput" type="password" autocomplete="current-password" placeholder="••••••••"><button class="password-visibility-toggle" type="button" data-toggle-password="emailLoginPasswordInput" data-fa-show="نمایش" data-en-show="Show" data-fa-hide="پنهان‌کردن" data-en-hide="Hide" aria-pressed="false">نمایش</button></div>
             <button id="emailLoginButton" class="secondary" type="button" data-fa="ورود با ایمیل" data-en="Sign in with email">ورود با ایمیل</button>
           </section>
           <button id="showSignupButton" class="text-button" type="button" data-fa="حساب جدید می‌خواهی؟ ثبت‌نام کن" data-en="New here? Create an account">حساب جدید می‌خواهی؟ ثبت‌نام کن</button>
@@ -91,7 +91,7 @@
           <label for="genderInput" data-fa="جنسیت" data-en="Gender">جنسیت</label><select id="genderInput" class="form-select"><option value="">انتخاب کن / Select</option><option value="woman">زن / Woman</option><option value="man">مرد / Man</option></select>
           <label for="interestInput" data-fa="جنسیت موردعلاقه" data-en="Interested in">جنسیت موردعلاقه</label><select id="interestInput" class="form-select"><option value="">انتخاب کن / Select</option><option value="woman">زن / Women</option><option value="man">مرد / Men</option><option value="both">هر دو / Both</option></select>
           <label for="emailInput" data-fa="ایمیل (خصوصی؛ برای تأیید و بازیابی)" data-en="Email (private; verification and recovery)">ایمیل (خصوصی؛ برای تأیید و بازیابی)</label><input id="emailInput" type="email" autocomplete="email" placeholder="you@example.com">
-          <label for="passwordInput" data-fa="گذرواژه (حداقل ۱۲ نویسه)" data-en="Password (at least 12 characters)">گذرواژه (حداقل ۱۲ نویسه)</label><input id="passwordInput" type="password" minlength="12" maxlength="128" autocomplete="new-password" placeholder="••••••••">
+          <label for="passwordInput" data-fa="گذرواژه (حداقل ۱۲ نویسه)" data-en="Password (at least 12 characters)">گذرواژه (حداقل ۱۲ نویسه)</label><div class="password-field"><input id="passwordInput" type="password" minlength="12" maxlength="128" autocomplete="new-password" placeholder="••••••••"><button class="password-visibility-toggle" type="button" data-toggle-password="passwordInput" data-fa-show="نمایش" data-en-show="Show" data-fa-hide="پنهان‌کردن" data-en-hide="Hide" aria-pressed="false">نمایش</button></div>
           <div id="signupTurnstile" class="turnstile-widget" aria-label="Cloudflare bot verification"></div>
           <p class="muted turnstile-note" data-fa="برای محافظت از قاصدک، پیش از ساخت حساب تأیید کن که ربات نیستی." data-en="To help protect Qasedak, complete this bot check before creating an account.">برای محافظت از قاصدک، پیش از ساخت حساب تأیید کن که ربات نیستی.</p>
           <button id="signupButton" class="primary" type="button" data-fa="ساخت حساب" data-en="Create account">ساخت حساب</button>
