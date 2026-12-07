@@ -5,7 +5,7 @@ const config: CapacitorConfig = {
   appName: 'Qasedak',
   webDir: 'www',
   bundledWebRuntime: false,
-  backgroundColor: '#101a16',
+  backgroundColor: '#101126',
   server: {
     androidScheme: 'https',
     iosScheme: 'capacitor'
@@ -13,12 +13,12 @@ const config: CapacitorConfig = {
   plugins: {
     SplashScreen: {
       launchShowDuration: 1200,
-      backgroundColor: '#101a16',
+      backgroundColor: '#101126',
       showSpinner: false
     },
     StatusBar: {
       style: 'LIGHT',
-      backgroundColor: '#17251f',
+      backgroundColor: '#17172d',
       overlaysWebView: false
     },
     Keyboard: {
