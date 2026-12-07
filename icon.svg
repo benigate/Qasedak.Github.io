@@ -1,52 +1,103 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#211735"/>
-      <stop offset="1" stop-color="#101a30"/>
+      <stop offset="0" stop-color="#39224f"/>
+      <stop offset=".52" stop-color="#1d1b3d"/>
+      <stop offset="1" stop-color="#101b35"/>
     </linearGradient>
-    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#a88ae8"/>
-      <stop offset="1" stop-color="#69b7d2"/>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#9d79d5" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#7862b8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0.8" y2="1">
+      <stop stop-color="#ffd9bd"/><stop offset="1" stop-color="#eaa982"/>
     </linearGradient>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#f0ddb0"/>
-      <stop offset="1" stop-color="#c9a96e"/>
+    <linearGradient id="girlHair" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#69416b"/><stop offset=".55" stop-color="#3b2949"/><stop offset="1" stop-color="#241d38"/>
     </linearGradient>
+    <linearGradient id="boyHair" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#6b5470"/><stop offset="1" stop-color="#29233e"/>
+    </linearGradient>
+    <linearGradient id="girlDress" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#b58de0"/><stop offset="1" stop-color="#7156a9"/>
+    </linearGradient>
+    <linearGradient id="boyTop" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#79b8cf"/><stop offset="1" stop-color="#456c9b"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff0bd"/><stop offset="1" stop-color="#d5aa62"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="7"/>
+      <feOffset dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
   </defs>
   <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <circle cx="256" cy="246" r="205" fill="none" stroke="url(#glow)" stroke-opacity=".42" stroke-width="3"/>
-  <ellipse cx="256" cy="260" rx="184" ry="145" fill="#8068b5" opacity=".12"/>
-  <path d="M75 366 Q256 342 437 366" fill="none" stroke="#bca6dc" stroke-opacity=".25" stroke-width="3"/>
-  <!-- girl -->
-  <g fill="#17182b" stroke="url(#glow)" stroke-width="3" stroke-linejoin="round">
-    <path d="M117 153 Q99 126 116 102 Q135 77 165 91 Q191 103 181 139 Q175 160 157 166Z"/>
-    <path d="M116 112 Q105 73 145 66 Q182 65 190 105 Q169 85 146 91 Q130 94 116 112Z" stroke="none"/>
-    <path d="M111 178 Q86 196 91 250 L72 359 L128 359 L151 275 L171 359 L225 359 L195 246 Q202 198 174 178Z"/>
-    <path d="M111 198 Q81 201 64 236 L45 261" fill="none" stroke-width="15" stroke-linecap="round"/>
-    <path d="M177 199 Q202 202 225 176 L244 151" fill="none" stroke-width="15" stroke-linecap="round"/>
+  <circle cx="256" cy="228" r="220" fill="url(#halo)"/>
+  <circle cx="256" cy="230" r="194" fill="none" stroke="#c6a9ee" stroke-opacity=".16" stroke-width="2"/>
+  <path d="M56 405 Q256 365 456 405" fill="none" stroke="#d7c1ed" stroke-opacity=".18" stroke-width="3"/>
+
+  <!-- Girl: soft animated-film styling -->
+  <g filter="url(#shadow)">
+    <path d="M64 390 Q72 315 91 269 Q99 244 117 230 L173 230 Q195 247 205 281 L230 390Z" fill="url(#girlDress)" stroke="#d7b8f1" stroke-width="3"/>
+    <path d="M102 283 Q128 301 154 301 Q180 300 199 281" fill="none" stroke="#e8d5fa" stroke-opacity=".55" stroke-width="5" stroke-linecap="round"/>
+    <path d="M101 255 Q74 272 65 311 L57 338" fill="none" stroke="#e8b99e" stroke-width="19" stroke-linecap="round"/>
+    <path d="M191 254 Q215 249 232 222 L247 199" fill="none" stroke="#e8b99e" stroke-width="19" stroke-linecap="round"/>
+    <path d="M238 211 Q245 196 252 185" fill="none" stroke="#ffd9bd" stroke-width="12" stroke-linecap="round"/>
+    <path d="M83 146 Q73 91 118 70 Q164 48 198 88 Q222 116 205 184 L192 247 Q167 272 119 248 Q88 220 83 146Z" fill="url(#girlHair)"/>
+    <ellipse cx="145" cy="151" rx="54" ry="66" fill="url(#skin)"/>
+    <path d="M91 142 Q90 86 137 82 Q183 75 201 120 Q178 103 154 108 Q123 111 103 143Z" fill="url(#girlHair)"/>
+    <path d="M91 143 Q79 193 102 235 Q80 223 73 183 Q67 135 91 111Z" fill="#513456"/>
+    <path d="M184 128 Q215 157 197 221 Q192 238 180 250 Q190 192 172 162Z" fill="#382541"/>
+    <ellipse cx="126" cy="155" rx="5.5" ry="8" fill="#39263e"/>
+    <ellipse cx="164" cy="155" rx="5.5" ry="8" fill="#39263e"/>
+    <circle cx="128" cy="152" r="2" fill="#fff"/>
+    <circle cx="166" cy="152" r="2" fill="#fff"/>
+    <path d="M138 184 Q146 191 155 183" fill="none" stroke="#a95763" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="111" cy="176" rx="11" ry="6" fill="#ee9c9b" opacity=".48"/>
+    <ellipse cx="178" cy="176" rx="11" ry="6" fill="#ee9c9b" opacity=".48"/>
+    <path d="M116 215 Q146 229 176 214" fill="none" stroke="#ffd9bd" stroke-width="4" stroke-linecap="round" opacity=".65"/>
   </g>
-  <!-- boy -->
-  <g fill="#17182b" stroke="url(#glow)" stroke-width="3" stroke-linejoin="round">
-    <circle cx="365" cy="127" r="35"/>
-    <path d="M330 121 Q334 82 371 89 Q402 94 400 132 Q379 108 354 111 Q341 113 330 121Z" stroke="none"/>
-    <path d="M333 171 Q307 190 312 246 L288 359 L343 359 L366 276 L386 359 L440 359 L412 245 Q419 195 392 171Z"/>
-    <path d="M334 198 Q309 202 288 177 L270 153" fill="none" stroke-width="15" stroke-linecap="round"/>
-    <path d="M397 198 Q425 204 443 237 L462 261" fill="none" stroke-width="15" stroke-linecap="round"/>
+
+  <!-- Boy -->
+  <g filter="url(#shadow)">
+    <path d="M284 390 Q296 307 313 271 Q328 239 354 232 L405 232 Q431 249 441 286 L459 390Z" fill="url(#boyTop)" stroke="#a9d8e8" stroke-width="3"/>
+    <path d="M321 278 Q360 301 403 278" fill="none" stroke="#c8eaf3" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/>
+    <path d="M318 256 Q296 257 281 230 L267 206" fill="none" stroke="#e8b99e" stroke-width="19" stroke-linecap="round"/>
+    <path d="M432 258 Q452 278 459 313 L465 337" fill="none" stroke="#e8b99e" stroke-width="19" stroke-linecap="round"/>
+    <path d="M271 213 Q263 198 257 187" fill="none" stroke="#ffd9bd" stroke-width="12" stroke-linecap="round"/>
+    <path d="M306 142 Q303 91 346 73 Q391 55 423 91 Q445 116 429 177 L414 226 Q389 254 344 238 Q313 218 306 142Z" fill="url(#boyHair)"/>
+    <ellipse cx="365" cy="151" rx="54" ry="66" fill="url(#skin)"/>
+    <path d="M311 139 Q312 86 358 83 Q402 78 423 119 Q398 104 374 107 Q342 108 319 143Z" fill="url(#boyHair)"/>
+    <path d="M310 140 Q298 171 314 218 Q294 204 294 169 Q294 130 311 111Z" fill="#39304b"/>
+    <ellipse cx="346" cy="155" rx="5.5" ry="8" fill="#34273e"/>
+    <ellipse cx="384" cy="155" rx="5.5" ry="8" fill="#34273e"/>
+    <circle cx="348" cy="152" r="2" fill="#fff"/>
+    <circle cx="386" cy="152" r="2" fill="#fff"/>
+    <path d="M356 184 Q365 191 375 183" fill="none" stroke="#a95763" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="331" cy="176" rx="11" ry="6" fill="#ee9c9b" opacity=".42"/>
+    <ellipse cx="400" cy="176" rx="11" ry="6" fill="#ee9c9b" opacity=".42"/>
   </g>
-  <!-- dandelion seeds released into the space between them -->
-  <g fill="url(#gold)" stroke="#f4e8cc" stroke-width="1.5" stroke-linecap="round">
-    <circle cx="251" cy="123" r="5"/>
-    <path d="M251 123l-10 -12m10 12l-13 2m13 -2l-2 14m2 -14l11 -10m-11 10l13 7"/>
-    <circle cx="278" cy="91" r="4"/>
-    <path d="M278 91l-8 -10m8 10l10 -10m-10 10l11 8m-11 -8l-9 9"/>
-    <circle cx="239" cy="177" r="3.5"/>
-    <path d="M239 177l-8 -9m8 9l-10 2m10 -2l0 10m0 -10l9 -7"/>
-    <circle cx="293" cy="157" r="3.5"/>
-    <path d="M293 157l-8 -8m8 8l9 -9m-9 9l10 7"/>
-    <circle cx="256" cy="218" r="3"/>
-    <path d="M256 218l-7 -8m7 8l8 -7m-8 7l8 7"/>
+
+  <!-- Dandelion drifting between them -->
+  <g stroke="url(#gold)" stroke-linecap="round" fill="none">
+    <path d="M256 197 Q253 166 260 135" stroke-width="3"/>
+    <path d="M260 135 L260 102" stroke-width="2"/>
+    <path d="M260 102 L244 88 M260 102 L276 87 M260 102 L282 105 M260 102 L273 119 M260 102 L257 124 M260 102 L242 113 M260 102 L237 98" stroke-width="2"/>
+    <path d="M244 88l-5 -7m5 7l7 -2 M276 87l4 -8m-4 8l8 3 M282 105l8 -3m-8 3l5 7 M273 119l7 7m-7 -7l-8 4 M257 124l-3 8m3 -8l7 5 M242 113l-8 3m8 -3l-2 -8 M237 98l-8 -4m8 4l-1 8" stroke-width="1.5"/>
   </g>
-  <g fill="#d9c8f2" opacity=".7">
-    <circle cx="220" cy="91" r="3"/><circle cx="306" cy="112" r="2.5"/><circle cx="263" cy="69" r="2"/><circle cx="224" cy="145" r="2"/>
+  <g fill="url(#gold)">
+    <circle cx="260" cy="102" r="4"/>
+    <path d="M230 78 Q237 70 242 79 Q237 85 230 78Z"/>
+    <path d="M292 83 Q301 77 303 86 Q297 91 292 83Z"/>
+    <path d="M300 131 Q307 124 312 132 Q306 139 300 131Z"/>
+    <path d="M220 137 Q227 130 232 138 Q226 145 220 137Z"/>
+    <path d="M277 151 Q284 144 289 152 Q283 159 277 151Z"/>
+    <circle cx="217" cy="104" r="3"/><circle cx="315" cy="105" r="2.5"/><circle cx="290" cy="61" r="2.5"/>
+    <circle cx="232" cy="166" r="2.5"/><circle cx="286" cy="179" r="2"/>
+  </g>
+  <g fill="#f7e9c7" opacity=".85">
+    <circle cx="194" cy="65" r="2"/><circle cx="324" cy="62" r="2"/><circle cx="256" cy="49" r="2.5"/>
   </g>
 </svg>
