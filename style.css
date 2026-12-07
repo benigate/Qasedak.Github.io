@@ -773,3 +773,125 @@ button.profile-menu-card{cursor:pointer}
 .password-field input{flex:1;min-width:0;margin:0}
 .password-field .password-visibility-toggle{flex:0 0 auto;min-width:64px;padding:0 12px;border:1px solid #bca36b88;border-radius:12px;background:linear-gradient(145deg,#17283a,#171b2e);color:#e8d7a8;font:inherit;font-size:12px;cursor:pointer}
 .password-field .password-visibility-toggle:focus-visible{outline:2px solid #bca36b;outline-offset:2px}
+
+
+/* Qasedak — approved direction: formal, warm, charming luxury with restrained violet/blue light */
+:root{
+  color-scheme:dark;
+  --bg:#0b0d1b;
+  --panel:#171a30;
+  --text:#f5f0e8;
+  --muted:#b9bfd0;
+  --gold:#e6cf9b;
+  --line:#7770a45c;
+  --accent:#a99aff;
+}
+html,body{background-color:#0b0d1b}
+body{
+  background:
+    radial-gradient(ellipse at 12% 8%,#5a3c9a42 0,transparent 34%),
+    radial-gradient(ellipse at 92% 24%,#1769a642 0,transparent 35%),
+    radial-gradient(ellipse at 52% 100%,#35245f55 0,transparent 48%),
+    linear-gradient(150deg,#090b18 0%,#11152a 48%,#0b1020 100%);
+  color:var(--text);
+}
+body::before{
+  opacity:.28;
+  background:
+    radial-gradient(1px 1px at 12% 18%,#f5e8c8 45%,transparent 65%),
+    radial-gradient(1px 1px at 28% 74%,#c9c0ff 45%,transparent 65%),
+    radial-gradient(2px 2px at 66% 22%,#a9d9ff 45%,transparent 65%),
+    radial-gradient(1px 1px at 84% 63%,#f2dfb2 45%,transparent 65%);
+  background-size:360px 390px;
+}
+body::after{
+  opacity:.42;
+  background:
+    radial-gradient(ellipse at 16% 28%,#7950c72b 0,transparent 40%),
+    radial-gradient(ellipse at 84% 40%,#287ad52b 0,transparent 42%);
+  filter:blur(46px);
+}
+.topbar{
+  background:#0c1020eF;
+  border-bottom:1px solid #b6a6df24;
+  box-shadow:0 8px 30px #05071444;
+}
+.brand{color:#f0dcae;text-shadow:0 0 18px #d9c18c44}
+.language{background:#171a30aa;border-color:#8d83b455;color:#e0d8eb}
+.hero{
+  border:1px solid #9a8acb48;
+  background:
+    radial-gradient(ellipse at 15% 0%,#7955b52b,transparent 46%),
+    radial-gradient(ellipse at 90% 90%,#2878b42b,transparent 48%),
+    linear-gradient(145deg,#1b1c35ed,#141a30f2 58%,#1a1731ed);
+  box-shadow:0 22px 64px #03051280,0 0 28px #6b56b51c,inset 0 1px #ffffff12;
+}
+.hero h1{color:#fff4df;text-shadow:0 3px 24px #d8c28d2b}
+.eyebrow{color:#d8c49b;text-shadow:0 0 14px #bda5e733}
+.intro,.muted{color:#c3c8d6}
+.dandelion{
+  color:#f0dfb7;
+  text-shadow:0 0 18px #f5e5bf88,0 0 48px #9274d977,0 0 78px #3c8bc944;
+  filter:drop-shadow(0 0 15px #b8a0e655);
+}
+.quote{color:#e6d6b5}
+.stats,.place,.account-status,.bio-panel,.message-card,.media-preview,.profile-modal-card,.conversation-item,.encounter-card,.profile-summary-card,.profile-menu-card,.wallet-panel,.profile-badges-panel{
+  border-color:#8b80b04a;
+  background:linear-gradient(135deg,#20213bed,#171b32f2 58%,#211b39ed);
+  box-shadow:0 14px 36px #03051255,inset 0 1px #ffffff0c;
+  backdrop-filter:blur(16px);
+}
+.stats strong,.profile-menu-icon,.profile-menu-card small b{color:var(--gold);text-shadow:0 0 14px #d8c18c22}
+.stats span{color:#bec5d5}
+.place>span{color:#b8a5ed;text-shadow:0 0 16px #9677e955}
+.primary{
+  color:#1b1923;
+  background:linear-gradient(110deg,#f0dfb6 0%,#dfc994 58%,#c5b9ec 100%);
+  box-shadow:0 8px 26px #d8c18c2b,0 0 18px #8d78c522;
+}
+.secondary{
+  color:#e6d5aa;
+  background:linear-gradient(120deg,#24213caa,#17243aaa);
+  border-color:#9b8acb77;
+}
+input,.form-select,textarea{
+  background:linear-gradient(135deg,#11172aee,#1b1932ee);
+  border-color:#7776a65c;
+  color:#f5f0e8;
+}
+input:focus,.form-select:focus,textarea:focus{
+  border-color:#a99aff;
+  box-shadow:0 0 0 3px #9278df20;
+}
+.bottom-nav{
+  background:#0d1121f2;
+  border-top:1px solid #9183b34a;
+  box-shadow:0 -12px 38px #03051277;
+  backdrop-filter:blur(20px);
+}
+.bottom-nav button{color:#b8bfd0}
+.bottom-nav button.selected{color:#f0dba9;text-shadow:0 0 14px #e4cd9633}
+.chat-compose{background:linear-gradient(130deg,#171c32f5,#211b39f5);border-color:#8276ad66}
+.chat-tool{background:#24213d;color:#e5d9bc;border-color:#8276ad66}
+.chat-avatar{background:radial-gradient(circle at 35% 25%,#f0dfb6,#8572b5 74%);color:#191728}
+.message-outgoing{background:linear-gradient(135deg,#29304c,#263b57);border-color:#777db1}
+.profile-modal{background:#050714df}
+.profile-modal-card{background:linear-gradient(155deg,#25223f,#151a30 62%,#1b2039)}
+.public-profile-cover{background:radial-gradient(ellipse at 18% 20%,#9271c7aa,transparent 42%),radial-gradient(ellipse at 82% 78%,#367fb699,transparent 45%),linear-gradient(130deg,#11182b,#211a3a)}
+.profile-summary-avatar{border-color:#d8c18c88;background:radial-gradient(circle,#d8c18c30,#29213e 70%);color:#f0dba9}
+.profile-menu-card{border-color:#8074a455}
+.profile-menu-actions button{background:#ffffff08;color:#e6d4a9}
+.wallet-panel{border-color:#8b80b04a}
+.wallet-balance-grid>div{border-color:#8b80b044;background:#10172aaa}
+.profile-badges-panel{border-color:#a48ad155}
+.profile-badge-card{border-color:#9d89c544;background:#101426cc}
+.profile-badge-emblem{background:#9a83d52b;color:#e6cf9b}
+@media(hover:hover){
+  .place,.conversation-item,.encounter-card,.stats,.profile-menu-card{transition:transform .24s ease,box-shadow .24s ease,border-color .24s ease}
+  .place:hover,.conversation-item:hover,.encounter-card:hover,.profile-menu-card:hover{
+    transform:translateY(-2px);
+    border-color:#b3a1e6a0;
+    box-shadow:0 18px 42px #03051277,0 0 20px #9278df1c;
+  }
+}
+@media(prefers-reduced-motion:reduce){body::before,body::after,.dandelion{animation:none!important}}
