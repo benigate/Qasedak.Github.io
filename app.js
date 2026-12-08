@@ -1571,6 +1571,18 @@
     applyLanguage();
     updateAccountUI();
   });
+  document.querySelectorAll('[data-toggle-password]').forEach(toggle => {
+    toggle.addEventListener('click', () => {
+      const input = document.getElementById(toggle.dataset.togglePassword);
+      if (!input) return;
+      const show = input.type === 'password';
+      input.type = show ? 'text' : 'password';
+      toggle.setAttribute('aria-pressed', String(show));
+      toggle.textContent = show
+        ? (language === 'fa' ? toggle.dataset.faHide : toggle.dataset.enHide)
+        : (language === 'fa' ? toggle.dataset.faShow : toggle.dataset.enShow);
+    });
+  });
   $('#signupButton').addEventListener('click', signup);
   $('#loginButton').addEventListener('click', login);
   $('#emailLoginButton').addEventListener('click', loginWithEmail);
@@ -1615,7 +1627,7 @@
   updateAccountUI();
   processVerificationLink();
   refreshSession();
-  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  if (!window.QASEDAK_NATIVE_APP && 'serviceWorker' in navigator && location.protocol !== 'file:') {
     window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
   }
 })();

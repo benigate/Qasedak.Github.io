@@ -2,8 +2,8 @@
 <html lang="fa" dir="rtl">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-  <meta name="theme-color" content="#17251f">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101126">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <link rel="icon" type="image/svg+xml" href="./icon.svg">
@@ -12,7 +12,7 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net https://challenges.cloudflare.com; connect-src 'self' https://fra.cloud.appwrite.io wss://fra.cloud.appwrite.io https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; img-src 'self' data: blob: https://fra.cloud.appwrite.io; media-src 'self' blob: https://fra.cloud.appwrite.io; style-src 'self' 'unsafe-inline'; font-src 'self' data:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="style.css?v=20261206-41">
+  <link rel="stylesheet" href="style.css?v=20261207-mobile-1">
   <title>قاصدک | Dandelion</title>
 </head>
 <body>
@@ -23,12 +23,51 @@
   <div id="ambientMusicControls" class="ambient-music-controls" aria-label="Music settings"><div class="ambient-mode-switch"><button id="ambientModeInstrumental" class="ambient-mode-button" type="button" aria-pressed="true">🎼 بی‌کلام</button><button id="ambientModeVocal" class="ambient-mode-button" type="button" aria-pressed="false">🎤 باکلام</button></div><button id="ambientMusicToggle" class="ambient-music-toggle" type="button" aria-pressed="true">🔇 میوت</button></div>
   <main>
     <section id="homeView" class="view active">
-      <div class="hero">
-        <p class="eyebrow" data-fa="جهانی از پیام‌های نادیده" data-en="A world of unseen messages">جهانی از پیام‌های نادیده</p>
-        <h1 data-fa="هر قاصدک، یک احتمال" data-en="Every dandelion, a possibility">هر قاصدک، یک احتمال</h1>
-        <p class="intro" data-fa="پیامت را به دست باد بسپار؛ شاید در جایی دور، کسی منتظرش باشد." data-en="Set your message free. Somewhere, someone may be waiting for it.">پیامت را به دست باد بسپار؛ شاید در جایی دور، کسی منتظرش باشد.</p>
-        <div class="dandelion" aria-hidden="true">✺</div>
-        <p class="quote" data-fa="بعضی چیزها ارزش انتظار کشیدن دارند." data-en="Some things are worth waiting for.">بعضی چیزها ارزش انتظار کشیدن دارند.</p>
+      <div class="hero hero-story">
+        <p class="eyebrow" data-fa="آزادیِ دو انسان، آغاز یک آشنایی" data-en="Two free souls, one new acquaintance">آزادیِ دو انسان، آغاز یک آشنایی</p>
+        <h1 data-fa="قاصدک؛ قصهٔ رهایی" data-en="Qasedak; a story of letting go">قاصدک؛ قصهٔ رهایی</h1>
+        <p class="intro" data-fa="گاهی دو نفر، از دو سوی جهان، چیزی را به دست باد می‌سپارند؛ شاید راهی برای آشنایی باز شود." data-en="Sometimes two people, worlds apart, set something free into the wind. Perhaps a path to knowing each other will open.">گاهی دو نفر، از دو سوی جهان، چیزی را به دست باد می‌سپارند؛ شاید راهی برای آشنایی باز شود.</p>
+        <div class="silhouette-scene" role="img" aria-label="دختری در سمت چپ و پسری در سمت راست، هر دو در حال رها کردن دانه‌های قاصدک">
+          <svg viewBox="0 0 640 390" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="sceneGlow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9474d9"/><stop offset="1" stop-color="#4f9fc9"/></linearGradient>
+              <linearGradient id="silhouette" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#27233e"/><stop offset="1" stop-color="#111525"/></linearGradient>
+              <radialGradient id="sceneAura"><stop stop-color="#7662b9" stop-opacity=".34"/><stop offset="1" stop-color="#7662b9" stop-opacity="0"/></radialGradient>
+              <filter id="seedGlow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            </defs>
+            <ellipse cx="320" cy="205" rx="270" ry="170" fill="url(#sceneAura)"/>
+            <path d="M75 270 Q185 160 300 210 T570 100" fill="none" stroke="#9d8bd0" stroke-opacity=".22" stroke-width="2" stroke-dasharray="5 12"/>
+            <g fill="url(#silhouette)" stroke="url(#sceneGlow)" stroke-opacity=".52" stroke-width="2">
+              <circle cx="115" cy="112" r="28"/>
+              <path d="M88 105 Q86 76 112 78 Q142 78 143 111 Q132 91 113 94 Q99 95 88 105Z" stroke="none"/>
+              <path d="M89 145 Q61 167 68 223 L47 355 L101 355 L121 255 L145 355 L195 355 L163 217 Q171 166 143 145Z"/>
+              <path d="M84 166 Q53 178 37 215 Q28 229 43 235 Q54 240 63 226 L111 187" stroke-linecap="round"/>
+              <path d="M147 167 Q169 174 189 156 Q201 145 211 135" fill="none" stroke-width="13" stroke-linecap="round"/>
+              <circle cx="525" cy="112" r="27"/>
+              <path d="M498 105 Q501 75 530 80 Q553 85 551 113 Q538 94 518 95Z" stroke="none"/>
+              <path d="M499 145 Q474 164 479 221 L451 355 L505 355 L526 255 L548 355 L596 355 L570 218 Q577 166 550 145Z"/>
+              <path d="M492 166 Q467 173 450 153 Q438 142 428 134" fill="none" stroke-width="13" stroke-linecap="round"/>
+              <path d="M558 166 Q586 179 601 214 Q610 229 595 235 Q582 239 574 224 L531 187" stroke-linecap="round"/>
+            </g>
+            <g fill="none" stroke="#d8c69a" stroke-linecap="round" stroke-width="2" opacity=".9">
+              <path d="M211 135 Q245 104 272 111"/><path d="M428 134 Q397 105 371 108"/>
+            </g>
+            <g fill="#e6d5ad" filter="url(#seedGlow)">
+              <circle cx="252" cy="112" r="3"/><circle cx="276" cy="91" r="2.5"/><circle cx="299" cy="126" r="2.2"/><circle cx="324" cy="87" r="3"/><circle cx="349" cy="119" r="2.4"/><circle cx="372" cy="92" r="2.5"/><circle cx="393" cy="145" r="2"/>
+            </g>
+            <g stroke="#e6d5ad" stroke-width="1.5" stroke-linecap="round" opacity=".8">
+              <path d="M252 112l-7 -9m7 9l-10 2m10 -2l-1 10m1 -10l8 -7m-8 7l10 5"/>
+              <path d="M324 87l-7 -8m7 8l8 -8m-8 8l9 8m-9 -8l-9 7"/>
+              <path d="M372 92l-7 -7m7 7l8 -8m-8 8l8 8"/>
+            </g>
+            <g fill="#a9a0d4" opacity=".65"><circle cx="225" cy="78" r="2"/><circle cx="414" cy="75" r="2"/><circle cx="303" cy="166" r="1.8"/><circle cx="348" cy="174" r="1.6"/></g>
+            <path d="M40 356 Q320 340 600 356" fill="none" stroke="#bca6dc" stroke-opacity=".2" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="home-manifesto">
+          <p data-fa="هیچ‌کس مالک انسان دیگری نیست؛ اما هر آشنایی شایسته احترام است." data-en="No one owns another person; every connection deserves respect.">هیچ‌کس مالک انسان دیگری نیست؛ اما هر آشنایی شایسته احترام است.</p>
+          <p data-fa="به‌دست آوردن قاصدک پایان ماجراجویی نیست؛ آغاز یک آشنایی ارزشمنده." data-en="Finding a dandelion is not the end of the adventure; it is the beginning of a meaningful connection.">به‌دست آوردن قاصدک پایان ماجراجویی نیست؛ آغاز یک آشنایی ارزشمنده.</p>
+        </div>
       </div>
       <div class="stats"><div><strong id="seedCount">3</strong><span data-fa="قاصدک‌های تو" data-en="Your dandelions">قاصدک‌های تو</span></div><div><strong>∞</strong><span data-fa="احتمال‌ها" data-en="Possibilities">احتمال‌ها</span></div></div>
       <button class="primary" data-go="world" data-fa="رفتن به جهان" data-en="Explore the world">رفتن به جهان</button>
@@ -66,14 +105,14 @@
           <label for="loginUsernameInput" data-fa="نام کاربری" data-en="Username">نام کاربری</label>
           <input id="loginUsernameInput" maxlength="30" autocomplete="username" placeholder="مثلاً dandelion_7">
           <label for="loginPasswordInput" data-fa="گذرواژه" data-en="Password">گذرواژه</label>
-          <input id="loginPasswordInput" type="password" autocomplete="current-password" placeholder="••••••••">
+          <div class="password-field"><input id="loginPasswordInput" type="password" autocomplete="current-password" placeholder="••••••••"><button class="password-visibility-toggle" type="button" data-toggle-password="loginPasswordInput" data-fa-show="نمایش" data-en-show="Show" data-fa-hide="پنهان‌کردن" data-en-hide="Hide" aria-pressed="false">نمایش</button></div>
           <button id="loginButton" class="primary" type="button" data-fa="ورود" data-en="Sign in">ورود</button>
           <button id="showEmailLoginButton" class="text-button" type="button" data-fa="ورود با ایمیل" data-en="Sign in with email">ورود با ایمیل</button>
           <section id="emailLoginPanel" class="bio-panel hidden">
             <label for="emailLoginInput" data-fa="ایمیل ثبت‌شده" data-en="Registered email">ایمیل ثبت‌شده</label>
             <input id="emailLoginInput" type="email" autocomplete="email" placeholder="you@example.com">
             <label for="emailLoginPasswordInput" data-fa="گذرواژه" data-en="Password">گذرواژه</label>
-            <input id="emailLoginPasswordInput" type="password" autocomplete="current-password" placeholder="••••••••">
+            <div class="password-field"><input id="emailLoginPasswordInput" type="password" autocomplete="current-password" placeholder="••••••••"><button class="password-visibility-toggle" type="button" data-toggle-password="emailLoginPasswordInput" data-fa-show="نمایش" data-en-show="Show" data-fa-hide="پنهان‌کردن" data-en-hide="Hide" aria-pressed="false">نمایش</button></div>
             <button id="emailLoginButton" class="secondary" type="button" data-fa="ورود با ایمیل" data-en="Sign in with email">ورود با ایمیل</button>
           </section>
           <button id="showSignupButton" class="text-button" type="button" data-fa="حساب جدید می‌خواهی؟ ثبت‌نام کن" data-en="New here? Create an account">حساب جدید می‌خواهی؟ ثبت‌نام کن</button>
@@ -91,7 +130,7 @@
           <label for="genderInput" data-fa="جنسیت" data-en="Gender">جنسیت</label><select id="genderInput" class="form-select"><option value="">انتخاب کن / Select</option><option value="woman">زن / Woman</option><option value="man">مرد / Man</option></select>
           <label for="interestInput" data-fa="جنسیت موردعلاقه" data-en="Interested in">جنسیت موردعلاقه</label><select id="interestInput" class="form-select"><option value="">انتخاب کن / Select</option><option value="woman">زن / Women</option><option value="man">مرد / Men</option><option value="both">هر دو / Both</option></select>
           <label for="emailInput" data-fa="ایمیل (خصوصی؛ برای تأیید و بازیابی)" data-en="Email (private; verification and recovery)">ایمیل (خصوصی؛ برای تأیید و بازیابی)</label><input id="emailInput" type="email" autocomplete="email" placeholder="you@example.com">
-          <label for="passwordInput" data-fa="گذرواژه (حداقل ۱۲ نویسه)" data-en="Password (at least 12 characters)">گذرواژه (حداقل ۱۲ نویسه)</label><input id="passwordInput" type="password" minlength="12" maxlength="128" autocomplete="new-password" placeholder="••••••••">
+          <label for="passwordInput" data-fa="گذرواژه (حداقل ۱۲ نویسه)" data-en="Password (at least 12 characters)">گذرواژه (حداقل ۱۲ نویسه)</label><div class="password-field"><input id="passwordInput" type="password" minlength="12" maxlength="128" autocomplete="new-password" placeholder="••••••••"><button class="password-visibility-toggle" type="button" data-toggle-password="passwordInput" data-fa-show="نمایش" data-en-show="Show" data-fa-hide="پنهان‌کردن" data-en-hide="Hide" aria-pressed="false">نمایش</button></div>
           <div id="signupTurnstile" class="turnstile-widget" aria-label="Cloudflare bot verification"></div>
           <p class="muted turnstile-note" data-fa="برای محافظت از قاصدک، پیش از ساخت حساب تأیید کن که ربات نیستی." data-en="To help protect Qasedak, complete this bot check before creating an account.">برای محافظت از قاصدک، پیش از ساخت حساب تأیید کن که ربات نیستی.</p>
           <button id="signupButton" class="primary" type="button" data-fa="ساخت حساب" data-en="Create account">ساخت حساب</button>
